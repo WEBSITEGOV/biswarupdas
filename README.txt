@@ -1,36 +1,12 @@
-ROYAL INDIAN WEDDING WEBSITE
-=============================
+ROYAL INDIAN WEDDING INVITATION — HTML + CSS ONLY
 
-Files
------
-index.html       Main invitation page
-style.css        Royal wine, antique-gold and ivory styling
-script.js        Opening animation, background music, countdown and demo RSVP
-wedding-music.mp3  Add your licensed romantic cinematic instrumental MP3 here
+No JavaScript is used. The envelope opens using a CSS checkbox/label interaction.
 
-Run locally
------------
-1. Extract this folder.
-2. Add an MP3 file named exactly: wedding-music.mp3
-3. Open index.html in a modern browser, or run a local server:
-   python3 -m http.server 8000
-   Then visit http://localhost:8000
+Publish on GitHub Pages:
+1. Upload index.html and style.css to the root of your repository.
+2. Open repository Settings > Pages.
+3. Choose Deploy from a branch, select your branch and /(root), then Save.
 
-IMPORTANT CUSTOMIZATION
------------------------
-- Replace [Bride's Name], [Groom's Name], date, event times, venue and address
-  in index.html with the real wedding details.
-- Change weddingConfig.date in script.js to the real date/time in ISO format,
-  including timezone. Example: 2027-02-15T18:00:00+05:30
-- Replace the Google Maps link with a direct map link for the venue.
-- Replace the decorative stock photo URLs in style.css with photos you have
-  permission to use, if desired.
-- The RSVP currently shows a demo confirmation only; it does not store or send
-  guest responses. Connect Formspree, a backend, or another RSVP service.
-- Browsers block autoplay with sound until a visitor interacts. The invitation
-  opens on click and then attempts to start the supplied music.
-
-Music
------
-Use a cinematic instrumental MP3 that you own or are licensed to use. This
-project intentionally does not bundle copyrighted commercial music.
+Customize the names, dates, event details, venue and RSVP email in index.html.
+Optional: place your own licensed MP3 in this folder named wedding-music.mp3.
+Guests must press Play; browsers do not reliably permit autoplay.
