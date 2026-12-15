@@ -28,11 +28,29 @@ async function startMusic() {
   }
 }
 
-openInvite.addEventListener("click", async () => {
-  envelope.classList.add("open");
-  await startMusic(); // Audio starts only after this user gesture (browser policy).
-  window.setTimeout(() => intro.classList.add("hidden"), 650);
+
+openInvite.addEventListener("click", async function () {
+
+    // Open envelope animation
+    envelope.classList.add("open");
+
+    // Start background music
+    try {
+        audio.volume = 0.5;
+        await audio.play();
+        updateMusicUI(true);
+    } catch (error) {
+        console.log("Music could not start:", error);
+        updateMusicUI(false);
+    }
+
+    // Close invitation screen
+    setTimeout(function () {
+        intro.classList.add("hidden");
+    }, 1200);
+
 });
+
 
 musicToggle.addEventListener("click", async () => {
   if (audio.paused) await startMusic();
