@@ -3,7 +3,71 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#4b101b"><title>Wedding Invitation</title>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css">\n<style>
+/* Traditional Bengali wedding decorations and animated couple */
+.hero { position:relative; isolation:isolate; overflow:hidden; }
+.hero::before {
+  content:"✺"; position:absolute; z-index:-1; top:3.5rem; left:50%;
+  transform:translateX(-50%); color:rgba(218,170,77,.12);
+  font-size:clamp(13rem,35vw,25rem); line-height:1; pointer-events:none;
+  animation:mandala-turn 65s linear infinite;
+}
+.couple-art {
+  position:relative; width:min(78vw,390px); margin:1.2rem auto 1.5rem;
+  display:grid; place-items:center; isolation:isolate;
+}
+.couple-art img {
+  display:block; position:relative; z-index:1; width:100%; max-height:410px;
+  object-fit:contain; filter:drop-shadow(0 12px 18px rgba(0,0,0,.38));
+  transform-origin:50% 85%; animation:couple-float 4.5s ease-in-out infinite;
+}
+.couple-halo {
+  position:absolute; z-index:0; width:78%; aspect-ratio:1; top:8%;
+  border:2px solid rgba(220,178,91,.8); border-radius:50%;
+  box-shadow:0 0 0 9px rgba(220,178,91,.09),0 0 32px rgba(255,190,72,.32),
+             inset 0 0 28px rgba(255,190,72,.16);
+  animation:halo-glow 3s ease-in-out infinite alternate;
+}
+.couple-petal { position:absolute; z-index:2; color:#f2b84e;
+  text-shadow:0 0 12px rgba(255,190,72,.8); pointer-events:none; }
+.petal-one { left:3%; top:25%; font-size:2rem; animation:petal-drift 5s ease-in-out infinite; }
+.petal-two { right:4%; top:48%; color:#e86c78; font-size:1.7rem;
+  animation:petal-drift 6s ease-in-out infinite reverse; }
+.details::before {
+  content:"❁  ॐ  ❁"; display:block; margin:0 auto .6rem; color:#d7ad61;
+  letter-spacing:.45rem; font-size:1.25rem;
+}
+.events article { position:relative; }
+.events article::before { display:block; margin-bottom:.35rem; color:#d7ad61; font-size:1.5rem; }
+.events article:nth-child(1)::before { content:"✿"; }
+.events article:nth-child(2)::before { content:"🪔"; }
+.events article:nth-child(3)::before { content:"❀"; }
+.venue::before {
+  content:"❧  শুভ বিবাহ  ❧"; display:block; color:#d7ad61;
+  margin-bottom:.5rem; letter-spacing:.12rem;
+}
+@keyframes couple-float {
+  0%,100% { transform:translateY(0) rotate(-.5deg); }
+  50% { transform:translateY(-10px) rotate(.5deg); }
+}
+@keyframes halo-glow {
+  from { opacity:.65; transform:scale(.97); }
+  to { opacity:1; transform:scale(1.03); }
+}
+@keyframes petal-drift {
+  0%,100% { transform:translate(0,0) rotate(0deg); }
+  50% { transform:translate(12px,-18px) rotate(25deg); }
+}
+@keyframes mandala-turn { to { transform:translateX(-50%) rotate(360deg); } }
+@media (max-width:600px) {
+  .couple-art { width:min(84vw,330px); margin:.8rem auto 1rem; }
+  .couple-art img { max-height:350px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .couple-art img,.couple-halo,.couple-petal,.hero::before { animation:none !important; }
+}
+</style>
+
 </head>
 <body>
 <input class="open-toggle" type="checkbox" id="open-invite">
@@ -23,6 +87,12 @@
   <p class="eyebrow">With the blessings of our families</p>
   <p class="small">Joyfully invite you to celebrate the wedding of</p>
   <h2>[Bride's Name]<em>&</em>[Groom's Name]</h2><div class="ornament">❧ ❦ ❧</div>
+  <div class="couple-art" aria-label="Illustration of a traditional Bengali bride and groom">
+   <span class="couple-halo" aria-hidden="true"></span>
+   <span class="couple-petal petal-one" aria-hidden="true">❀</span>
+   <span class="couple-petal petal-two" aria-hidden="true">✿</span>
+   <img src="bengali-bride-groom.png" alt="Cartoon Bengali bride in a red Banarasi saree and groom wearing a cream sherwani and traditional topor">
+  </div>
   <p class="date">15 February 2027 <span>•</span> 6:00 PM onwards</p>
   <p class="intro">Two hearts, one beautiful journey. Your presence will make our celebration complete.</p>
   <a class="gold-button" href="#events">Explore the celebration ↓</a>
