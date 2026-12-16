@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#4b101b"><title>Wedding Invitation</title>
-<link rel="stylesheet" href="style.css">\n<style>
+<link rel="stylesheet" href="style.css">
+<style>
 /* Traditional Bengali wedding decorations and animated couple */
 .hero { position:relative; isolation:isolate; overflow:hidden; }
 .hero::before {
@@ -59,13 +60,30 @@
   50% { transform:translate(12px,-18px) rotate(25deg); }
 }
 @keyframes mandala-turn { to { transform:translateX(-50%) rotate(360deg); } }
-@media (max-width:600px) {
+@media (max-width:700px) {
   .couple-art { width:min(84vw,330px); margin:.8rem auto 1rem; }
   .couple-art img { max-height:350px; }
 }
 @media (prefers-reduced-motion:reduce) {
   .couple-art img,.couple-halo,.couple-petal,.hero::before { animation:none !important; }
 }
+
+/* Keep the opening cover exactly as wide as the main invitation page */
+.site {
+  width: 100%;
+  box-sizing: border-box;
+}
+.cover,
+.invitation {
+  width: 100%;
+  box-sizing: border-box;
+}
+.cover .frame {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
 </style>
 
 </head>
@@ -74,9 +92,19 @@
 <main class="site">
 <section class="cover">
  <div class="frame">
+  <!-- Animated Bengali wedding cover decorations -->
+  <div class="butterfly butterfly-one" aria-hidden="true">🦋</div>
+  <div class="butterfly butterfly-two" aria-hidden="true">🦋</div>
+  <div class="butterfly butterfly-three" aria-hidden="true">🦋</div>
+  <img class="cover-butterfly butterfly-one cover-butterfly-png" src="traditional-butterfly.png" alt="" aria-hidden="true">
+  <img class="cover-butterfly butterfly-two" src="traditional-butterfly.png" alt="" aria-hidden="true">
+  <div class="cover-petals" aria-hidden="true">
+   <span>✿</span><span>❀</span><span>✽</span><span>✿</span>
+  </div>
   <div class="mandala">✺</div><p class="eyebrow">Together with their families</p>
   <h1>Wedding<br><i>Invitation</i></h1><div class="ornament">❧ ❦ ❧</div>
   <p class="cover-sub">A celebration of love</p>
+  <img class="cover-couple" src="couple-namaste.png" alt="Traditional bride and groom welcoming guests with namaste">
   <label class="open-button" id="open-button" for="open-invite">✧ &nbsp; Tap to open &nbsp; ✧</label>
   <p class="hint">Your invitation awaits · Music begins when you open</p>
   <p class="music-status" id="music-status" aria-live="polite"></p>
@@ -84,6 +112,25 @@
 </section>
 <section class="invitation">
  <header class="hero">
+  <!-- Traditional Bengali wedding decorations -->
+  <div class="main-decor" aria-hidden="true">
+   <div class="banana-tree banana-left">
+     <img src="banana-tree.png" alt="" aria-hidden="true">
+    </div>
+    <div class="banana-tree banana-right">
+     <img src="banana-tree.png" alt="" aria-hidden="true">
+    </div>
+    <div class="wedding-kalash"><span>❀</span><b>मंगल</b></div>
+   <div class="wedding-diya diya-left">🪔</div>
+   <div class="wedding-diya diya-right">🪔</div>
+   <img class="main-butterfly main-butterfly-one" src="traditional-butterfly.png" alt="" aria-hidden="true">
+   <img class="main-butterfly main-butterfly-two" src="traditional-butterfly.png" alt="" aria-hidden="true">
+   <img class="main-diya diya-left" src="traditional-diya.png" alt="" aria-hidden="true">
+   <img class="main-diya diya-right" src="traditional-diya.png" alt="" aria-hidden="true">
+   <span class="main-flower flower-one">✿</span>
+   <span class="main-flower flower-two">❀</span>
+   <span class="main-flower flower-three">✽</span>
+  </div>
   <p class="eyebrow">With the blessings of our families</p>
   <p class="small">Joyfully invite you to celebrate the wedding of</p>
   <h2>[Bride's Name]<em>&</em>[Groom's Name]</h2><div class="ornament">❧ ❦ ❧</div>
