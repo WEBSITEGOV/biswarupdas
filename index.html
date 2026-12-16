@@ -13,8 +13,9 @@
   <div class="mandala">✺</div><p class="eyebrow">Together with their families</p>
   <h1>Wedding<br><i>Invitation</i></h1><div class="ornament">❧ ❦ ❧</div>
   <p class="cover-sub">A celebration of love</p>
-  <label class="open-button" for="open-invite">✧ &nbsp; Tap to open &nbsp; ✧</label>
-  <p class="hint">Your invitation awaits</p>
+  <label class="open-button" id="open-button" for="open-invite">✧ &nbsp; Tap to open &nbsp; ✧</label>
+  <p class="hint">Your invitation awaits · Music begins when you open</p>
+  <p class="music-status" id="music-status" aria-live="polite"></p>
  </div>
 </section>
 <section class="invitation">
@@ -40,16 +41,9 @@
 </section>
 </main>
 <aside class="music">
-  <span>♫</span>
-  <div>
-    <strong>Wedding soundtrack</strong>
-    <small>Romantic instrumental</small>
-  </div>
-
-  <audio autoplay loop controls preload="auto">
-    <source src="wedding-music.mp3" type="audio/mpeg">
-    Audio is not supported by your browser.
-  </audio>
+ <span>♫</span><div><strong>Wedding soundtrack</strong><small id="music-label">Tap the envelope to play</small></div>
+ <audio id="wedding-audio" loop preload="auto"><source src="wedding-music.mp3" type="audio/mpeg">Audio is not supported by your browser.</audio>
+ <button id="music-toggle" type="button" aria-label="Play or pause wedding music">Play</button>
 </aside>
- <!-- <audio controls loop preload="none"><source src="wedding-music.mp3" type="audio/mpeg">Audio is not supported by your browser.</audio></aside> -->
+<script src="script.js"></script>
 </body></html>

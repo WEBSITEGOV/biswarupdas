@@ -10,7 +10,7 @@
 .cover .eyebrow{color:var(--gold)}.frame h1{margin:22px 0 8px;font:500 clamp(48px,10vw,76px)/.98 'Playfair Display',serif}.frame h1 i{color:#f0dfad;font-weight:400}
 .ornament{color:#b18a48;font-size:28px;letter-spacing:.15em;margin:18px 0}.cover .ornament{color:var(--gold)}.cover-sub{font-size:22px;letter-spacing:.08em}
 .open-button,.gold-button{display:inline-flex;align-items:center;justify-content:center;margin-top:25px;padding:14px 27px;border:1px solid var(--gold);color:var(--deep);background:linear-gradient(135deg,#f3dfaa,#c49a4c);font:600 12px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:.25s}
-.open-button:hover,.gold-button:hover{transform:translateY(-3px);box-shadow:0 10px 25px #16050a55}.hint{color:#e8d9bd;font:11px Arial,sans-serif;margin-top:20px}
+.open-button:hover,.gold-button:hover{transform:translateY(-3px);box-shadow:0 10px 25px #16050a55}.hint{color:#e8d9bd;font:11px Arial,sans-serif;margin-top:20px}.music-status{color:#f0dfad;font:12px Arial,sans-serif;min-height:14px}
 .invitation{width:min(100%,1100px);margin:auto;padding:34px 22px 28px;background:var(--ivory);min-height:100vh;opacity:0;transform:translateY(24px);transition:opacity .9s ease .35s,transform .9s ease .35s}
 #open-invite:checked~.site .cover{transform:translateY(-105%);opacity:0;visibility:hidden}
 #open-invite:checked~.site .invitation{opacity:1;transform:translateY(0)}
@@ -23,6 +23,7 @@
 .venue{background:#f4e8d4}.venue h4{color:var(--maroon);font:500 28px 'Playfair Display',serif}
 footer{padding:25px 10px;border-top:1px solid #dfcda7;text-align:center;color:#8b6b42;letter-spacing:.08em}
 .music{position:fixed;z-index:8;right:16px;bottom:16px;display:flex;align-items:center;gap:10px;max-width:calc(100vw - 32px);padding:10px 12px;border:1px solid #c9a65c;color:var(--ivory);background:#27080fee;box-shadow:0 8px 25px #0004}
-.music>span{color:var(--gold);font-size:24px}.music strong,.music small{display:block;white-space:nowrap}.music strong{font:12px Arial,sans-serif}.music small{margin-top:3px;color:#d8c5a4;font:10px Arial,sans-serif}.music audio{width:145px;height:32px}
-@media(max-width:680px){.frame{min-height:78vh;padding:45px 20px}.events{grid-template-columns:1fr;max-width:420px;margin:auto}.hero{min-height:590px;padding:55px 18px}.date{font-size:18px}.music{left:12px;right:12px;bottom:12px;justify-content:center}.music audio{width:min(38vw,145px)}}
+.music>span{color:var(--gold);font-size:24px}.music strong,.music small{display:block;white-space:nowrap}.music strong{font:12px Arial,sans-serif}.music small{margin-top:3px;color:#d8c5a4;font:10px Arial,sans-serif}
+.music button{border:1px solid var(--gold);background:#d8b66a;color:#27080f;padding:8px 12px;cursor:pointer;font:11px Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+@media(max-width:680px){.frame{min-height:78vh;padding:45px 20px}.events{grid-template-columns:1fr;max-width:420px;margin:auto}.hero{min-height:590px;padding:55px 18px}.date{font-size:18px}.music{left:12px;right:12px;bottom:12px;justify-content:center}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}}
