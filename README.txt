@@ -1,17 +1,21 @@
-ROYAL INDIAN WEDDING INVITATION — CLICK TO START MUSIC
+BRIDE-SIDE WEDDING INVITATION WEBSITE
 
-Files: index.html, style.css, script.js
+Included:
+- index.html
+- style.css
+- lord-ganesha.png
+- traditional-butterfly.png
+- traditional-diya.png
 
-When a visitor clicks "Tap to open", the invitation opens using the CSS checkbox
-and script.js starts wedding-music.mp3 with sound. Browsers require this visitor
-interaction; automatic sound on an untouched page is normally blocked.
+IMPORTANT: The HTML intentionally retains the existing banana-tree.png references on both sides of the main invitation, and retains the existing main-page Bengali bride/groom illustration reference (bengali-bride-groom.png), music reference (wedding-music.mp3), and script.js reference.
+Keep your original files banana-tree.png, bengali-bride-groom.png, wedding-music.mp3, and script.js in this same folder when deploying. They were not available in the files supplied for this update, so they are not included in this ZIP.
 
-IMPORTANT:
-1. Put your own licensed MP3 in this same folder.
-2. Name it exactly: wedding-music.mp3
-3. Upload all four files (index.html, style.css, script.js, wedding-music.mp3)
-   to the root of your GitHub Pages repository.
-4. Replace the sample names, dates, venue and RSVP email in index.html.
+Edit the bracketed placeholders in index.html:
+[Bride's Name], [Groom's Name], [Bride's Parents' Names], [Bride's Father's Name], [Bride's Mother's Name], [Groom's Father's Name], [Groom's Mother's Name], venue names and addresses.
 
-GitHub Pages: Repository Settings > Pages > Deploy from a branch > choose your
-branch and /(root) > Save.
+The existing sample dates and times from the supplied invitation have been retained:
+Haldi: 14 February 2027, 11:00 AM onwards
+Wedding: 15 February 2027, 6:00 PM onwards
+Reception: 16 February 2027, 7:00 PM onwards
+
+Upload all files together to GitHub Pages or your static hosting folder.

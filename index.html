@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#4b101b"><title>Wedding Invitation</title>
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#4b101b"><title>Groom Side Wedding Invitation</title>
+<link rel="stylesheet" href="style_wishes.css">
 <style>
 /* Traditional Bengali wedding decorations and animated couple */
 .hero { position:relative; isolation:isolate; overflow:hidden; }
@@ -60,30 +60,13 @@
   50% { transform:translate(12px,-18px) rotate(25deg); }
 }
 @keyframes mandala-turn { to { transform:translateX(-50%) rotate(360deg); } }
-@media (max-width:700px) {
+@media (max-width:600px) {
   .couple-art { width:min(84vw,330px); margin:.8rem auto 1rem; }
   .couple-art img { max-height:350px; }
 }
 @media (prefers-reduced-motion:reduce) {
   .couple-art img,.couple-halo,.couple-petal,.hero::before { animation:none !important; }
 }
-
-/* Keep the opening cover exactly as wide as the main invitation page */
-.site {
-  width: 100%;
-  box-sizing: border-box;
-}
-.cover,
-.invitation {
-  width: 100%;
-  box-sizing: border-box;
-}
-.cover .frame {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-}
-
 </style>
 
 </head>
@@ -101,10 +84,15 @@
   <div class="cover-petals" aria-hidden="true">
    <span>✿</span><span>❀</span><span>✽</span><span>✿</span>
   </div>
-  <div class="mandala">✺</div><p class="eyebrow">Together with their families</p>
+  <div class="mandala">✺</div><p class="eyebrow">Kalyanasundara</p>
   <h1>Wedding<br><i>Invitation</i></h1><div class="ornament">❧ ❦ ❧</div>
-  <p class="cover-sub">A celebration of love</p>
-  <img class="cover-couple" src="couple-namaste.png" alt="Traditional bride and groom welcoming guests with namaste">
+  <p class="cover-sub">॥ श्री गणेशाय नमः ॥<br>
+              वक्रतुण्ड महाकाय सूर्यकोटि समप्रभः ।<br>
+              निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा ॥</p>
+  <div class="ganesha-wrap" aria-label="Lord Ganesha blessing the wedding invitation">
+   <span class="ganesha-halo" aria-hidden="true"></span>
+   <img class="cover-ganesha" src="lord-ganesha.png" alt="Traditional illustration of Lord Ganesha">
+  </div>
   <label class="open-button" id="open-button" for="open-invite">✧ &nbsp; Tap to open &nbsp; ✧</label>
   <p class="hint">Your invitation awaits · Music begins when you open</p>
   <p class="music-status" id="music-status" aria-live="polite"></p>
@@ -131,30 +119,78 @@
    <span class="main-flower flower-two">❀</span>
    <span class="main-flower flower-three">✽</span>
   </div>
-  <p class="eyebrow">With the blessings of our families</p>
-  <p class="small">Joyfully invite you to celebrate the wedding of</p>
+  <p class="eyebrow">With the blessings of the Almighty</p>
+  <p class="small">[Groom's Parents' Names] cordially invite you to the wedding of their beloved son</p>
   <h2>[Bride's Name]<em>&</em>[Groom's Name]</h2><div class="ornament">❧ ❦ ❧</div>
+  <p class="family-line">Son of <strong>[Groom's Father's Name]</strong> &amp; <strong>[Groom's Mother's Name]</strong></p>
+  <p class="family-line">to be united with <strong>[Bride's Name]</strong>, daughter of <strong>[Bride's Father's Name]</strong> &amp; <strong>[Bride's Mother's Name]</strong></p>
   <div class="couple-art" aria-label="Illustration of a traditional Bengali bride and groom">
    <span class="couple-halo" aria-hidden="true"></span>
    <span class="couple-petal petal-one" aria-hidden="true">❀</span>
    <span class="couple-petal petal-two" aria-hidden="true">✿</span>
-   <img src="bengali-bride-groom.png" alt="Cartoon Bengali bride in a red Banarasi saree and groom wearing a cream sherwani and traditional topor">
+   <img src="couple-namaste.png" alt="Cartoon Bengali bride in a red Banarasi saree and groom wearing a cream sherwani and traditional topor">
   </div>
   <p class="date">15 February 2027 <span>•</span> 6:00 PM onwards</p>
-  <p class="intro">Two hearts, one beautiful journey. Your presence will make our celebration complete.</p>
-  <a class="gold-button" href="#events">Explore the celebration ↓</a>
+  <p class="intro">With great joy, the groom's family requests the honour of your presence and blessings as the couple begins their new journey together.</p>
+  <!-- <a class="gold-button" href="#events">Explore the celebration ↓</a> -->
  </header>
- <section class="details" id="events"><p class="eyebrow">Save the dates</p><h3>Wedding Celebrations</h3>
+ <section class="details" id="events"><p class="eyebrow">Wedding festivities hosted by the groom's family</p><h3>Wedding Celebrations</h3>
   <div class="events">
-   <article><b>✿</b><h4>Haldi</h4><p>14 February 2027</p><p>11:00 AM onwards</p><small>[Add venue / address]</small></article>
-   <article><b>❋</b><h4>Wedding Ceremony</h4><p>15 February 2027</p><p>6:00 PM onwards</p><small>[Add venue / address]</small></article>
-   <article><b>❀</b><h4>Reception</h4><p>16 February 2027</p><p>7:00 PM onwards</p><small>[Add venue / address]</small></article>
+   <article><b>✿</b><h4>Haldi Ceremony</h4><p>14 February 2027</p><p>11:00 AM onwards</p><small>[Haldi venue / address]</small></article>
+   <article><b>❋</b><h4>Wedding Ceremony</h4><p>15 February 2027</p><p>6:00 PM onwards</p><small>[Wedding venue / address]</small></article>
+   <article><b>❀</b><h4>Reception</h4><p>16 February 2027</p><p>7:00 PM onwards</p><small>[Reception venue / address]</small></article>
   </div>
  </section>
- <section class="venue"><p class="eyebrow">Where we meet</p><h3>The Venue</h3><h4>[Wedding Venue Name]</h4><p>[Full venue address, city]</p></section>
- <section class="rsvp"><p class="eyebrow">With love</p><h3>We await your presence</h3><p>Kindly bless the couple with your presence and good wishes.</p>
- <a class="gold-button" href="mailto:your-email@example.com?subject=Wedding%20RSVP">RSVP by email</a></section>
- <footer>Made with love · [Bride's Name] &amp; [Groom's Name]</footer>
+ <section class="venue"><p class="eyebrow">With love from the groom's family</p><h3>Wedding Venue</h3><h4>[Wedding Venue Name]</h4><p>[Full venue address, city]</p><p class="venue-note">We look forward to celebrating this auspicious occasion with you.</p></section>
+
+ <!-- Pre-wedding photo gallery: place this section immediately before Send Your Wishes -->
+ <section class="prewedding-gallery" id="prewedding">
+  <p class="eyebrow">A glimpse of our journey</p>
+  <h3>Pre-Wedding Moments</h3>
+  <p class="gallery-intro">A few beautiful memories before our forever begins.</p>
+
+  <div class="prewedding-slider" aria-label="Automatically sliding pre-wedding photo gallery">
+   <div class="prewedding-track">
+    <figure class="prewedding-slide">
+     <img src="couple-namaste.png" alt="Pre-wedding photograph 1">
+     <figcaption>A beautiful beginning</figcaption>
+    </figure>
+    <figure class="prewedding-slide">
+     <img src="bengali-bride-groom.png" alt="Pre-wedding photograph 2">
+     <figcaption>Moments to cherish</figcaption>
+    </figure>
+    <figure class="prewedding-slide">
+     <img src="prewedding-3.jpg" alt="Pre-wedding photograph 3">
+     <figcaption>Together is a lovely place to be</figcaption>
+    </figure>
+    <figure class="prewedding-slide">
+     <img src="prewedding-4.jpg" alt="Pre-wedding photograph 4">
+     <figcaption>Our story, our forever</figcaption>
+    </figure>
+   </div>
+   <div class="gallery-dots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  </div>
+ </section>
+
+ <section class="rsvp" id="wishes">
+  <p class="eyebrow">With love</p>
+  <h3>Send Your Wishes</h3>
+  <p>Share your blessings and heartfelt wishes with the couple.</p>
+
+  <div class="wishes-form">
+   <label class="sr-only" for="weddingWish">Your wedding wishes</label>
+   <textarea
+    id="weddingWish"
+    rows="5"
+    maxlength="1500"
+    placeholder="Write your lovely wishes here..."
+    required
+   ></textarea>
+   <button class="gold-button" type="button" onclick="sendWeddingWish()">Send Wishes ❤️</button>
+   <p class="wishes-note">Your message will open in WhatsApp. Please press Send there to deliver it.</p>
+  </div>
+ </section>
+ <footer>Invited with love by [Groom's Parents' Names] · [Bride's Name] &amp; [Groom's Name]</footer>
 </section>
 </main>
 <aside class="music">
@@ -162,5 +198,33 @@
  <audio id="wedding-audio" loop preload="auto"><source src="wedding-music.mp3" type="audio/mpeg">Audio is not supported by your browser.</audio>
  <button id="music-toggle" type="button" aria-label="Play or pause wedding music">Play</button>
 </aside>
+
+<script>
+/* Replace this with the groom's WhatsApp number, including country code.
+   Example for India: 919876543210 (no +, spaces or hyphens). */
+const GROOM_WHATSAPP_NUMBER = "8967102343";
+
+function sendWeddingWish() {
+  const wishField = document.getElementById("weddingWish");
+  const wish = wishField.value.trim();
+
+  if (!wish) {
+    alert("Please write your wishes first.");
+    wishField.focus();
+    return;
+  }
+
+  if (!/^\d{10,15}$/.test(GROOM_WHATSAPP_NUMBER) ||
+      GROOM_WHATSAPP_NUMBER === "91XXXXXXXXXX") {
+    alert("Please add the groom's WhatsApp number in the HTML first.");
+    return;
+  }
+
+  const message = encodeURIComponent("💐 Wedding Wishes 💐\n\n" + wish);
+  const whatsappUrl = "https://wa.me/" + GROOM_WHATSAPP_NUMBER + "?text=" + message;
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+}
+</script>
+
 <script src="script.js"></script>
 </body></html>

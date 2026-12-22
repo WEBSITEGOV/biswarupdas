@@ -289,20 +289,6 @@ footer{padding:25px 10px;border-top:1px solid #dfcda7;text-align:center;color:#8
 }
 .open-button:hover { box-shadow: 0 10px 25px rgba(75,16,27,.22); }
 
-.cover-couple {
-  display: block;
-  width: min(58%, 245px);
-  height: clamp(145px, 23vh, 220px);
-  object-fit: contain;
-  margin: 4px auto -3px;
-  filter: drop-shadow(0 9px 13px rgba(75,16,27,.18));
-  animation: cover-couple-welcome 4s ease-in-out infinite;
-}
-@keyframes cover-couple-welcome {
-  0%,100% { transform: translateY(0) rotate(-.5deg); }
-  50% { transform: translateY(-7px) rotate(.5deg); }
-}
-
 /* PNG butterflies on the cover */
 .cover-butterfly {
   position: absolute;
@@ -348,7 +334,6 @@ footer{padding:25px 10px;border-top:1px solid #dfcda7;text-align:center;color:#8
 }
 
 @media (max-width: 680px) {
-  .cover-couple { width: min(55%, 190px); height: clamp(125px, 19vh, 170px); }
   .cover-butterfly { width: 38px; }
   .butterfly-three { width: 30px; }
   .main-butterfly-one { left: 5%; width: 48px; }
@@ -358,7 +343,7 @@ footer{padding:25px 10px;border-top:1px solid #dfcda7;text-align:center;color:#8
   .main-diya.diya-right { right: 5%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .cover-couple, .cover-butterfly, .main-butterfly, .main-diya { animation: none !important; }
+  .cover-butterfly, .main-butterfly, .main-diya, .cover-ganesha, .ganesha-halo { animation: none !important; }
 }
 
 
@@ -371,5 +356,148 @@ footer{padding:25px 10px;border-top:1px solid #dfcda7;text-align:center;color:#8
 .main-decor .main-butterfly { z-index: 2; }
 .main-decor .main-diya { z-index: 2; }
 @media (max-width: 680px) {
-  .cover-couple { width: min(48%, 175px); height: clamp(105px, 16vh, 150px); }
 }
+
+
+/* Lord Ganesha on the opening card: soft floating motion and golden aura. */
+.ganesha-wrap {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: min(58%, 245px);
+  height: clamp(155px, 25vh, 230px);
+  margin: 2px auto 0;
+}
+.ganesha-halo {
+  position: absolute;
+  z-index: 0;
+  width: 78%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255,196,67,.35), rgba(255,196,67,.12) 48%, transparent 72%);
+  box-shadow: 0 0 28px rgba(225,165,48,.35), 0 0 58px rgba(255,190,70,.22);
+  animation: ganesha-aura 2.8s ease-in-out infinite alternate;
+}
+.cover-ganesha {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 0 9px rgba(218,157,35,.48)) drop-shadow(0 8px 14px rgba(75,16,27,.16));
+  animation: ganesha-float 4.5s ease-in-out infinite;
+}
+@keyframes ganesha-aura {
+  from { opacity: .65; transform: scale(.94); filter: brightness(.96); }
+  to { opacity: 1; transform: scale(1.08); filter: brightness(1.14); }
+}
+@keyframes ganesha-float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+.family-line {
+  max-width: 680px;
+  margin: 7px auto;
+  color: #795b3a;
+  font-size: 18px;
+  line-height: 1.45;
+}
+.family-line strong { color: var(--maroon); font-weight: 700; }
+.venue-note { color: #8d7046; font-style: italic; }
+@media (max-width: 680px) {
+  .ganesha-wrap { width: min(56%, 190px); height: clamp(125px, 19vh, 175px); }
+  .family-line { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cover-ganesha, .ganesha-halo { animation: none !important; }
+}
+
+/* Keep Lord Ganesha clear of the Tap to Open button on every screen size. */
+.cover .frame {
+  min-height: 0;
+  height: auto;
+  max-height: calc(100svh - 48px);
+  overflow: hidden; /* No scrolling on the opening page */
+  padding: clamp(14px, 3vh, 30px) 24px;
+  gap: 0;
+}
+.cover .mandala { font-size: 48px; margin: 0 0 8px; }
+.cover .frame .eyebrow { margin: 0; }
+.cover .frame h1 { margin: 8px 0 4px; }
+.cover .frame .ornament { margin: 8px 0; }
+.cover .cover-sub { margin: 4px 0 8px; }
+.ganesha-wrap {
+  flex: 0 0 auto;
+  width: min(38%, 180px);
+  height: clamp(100px, 17vh, 155px);
+  margin: 0 auto;
+}
+.cover .open-button {
+  position: relative;
+  z-index: 5;
+  flex: 0 0 auto;
+  margin-top: clamp(70px, 5vh, 52px);
+}
+.cover .hint { margin: 10px 0 0; }
+.cover .music-status { margin: 5px 0 0; }
+
+@media (max-width: 680px) {
+  .cover { padding: 18px; }
+  .cover .frame {
+    width: min(520px, 100%);
+    max-height: calc(100svh - 36px);
+    padding: 20px 18px;
+  }
+  .cover .mandala { font-size: 38px; margin-bottom: 5px; }
+  .cover .frame h1 { font-size: clamp(38px, 9vw, 54px); margin: 5px 0 2px; }
+  .cover .frame .ornament { font-size: 22px; margin: 5px 0; }
+  .cover .cover-sub { font-size: 18px; margin: 2px 0 5px; }
+  .ganesha-wrap {
+    width: min(42%, 145px);
+    height: clamp(88px, 14vh, 118px);
+  }
+  .cover .open-button { margin-top: 30px; padding: 12px 20px; }
+  .cover .hint { margin-top: 7px; font-size: 10px; }
+}
+
+
+/* Prevent scrolling on the opening page; keep the invitation page scrollable after opening. */
+body:has(#open-invite:not(:checked)) {
+  overflow: hidden;
+  height: 100vh;
+}
+body:has(#open-invite:checked) {
+  overflow-x: hidden;
+  overflow-y: auto;
+  height: auto;
+}
+
+
+/* Wedding wishes form */
+.wishes-section { padding-top: 65px; padding-bottom: 75px; }
+.wishes-form {
+  width: min(100%, 560px); margin: 28px auto 0; padding: clamp(20px, 4vw, 34px);
+  text-align: left; border: 1px solid #ddc99e;
+  background: linear-gradient(145deg, #fffdf7, #f8ecd8);
+  box-shadow: 0 12px 30px rgba(75,16,27,.07);
+}
+.wishes-form label {
+  display: block; margin: 0 0 8px; color: var(--maroon);
+  font: 600 12px Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase;
+}
+.wishes-form input, .wishes-form textarea {
+  display: block; width: 100%; margin: 0 0 22px; padding: 14px 15px;
+  border: 1px solid #d9bd7d; border-radius: 2px; outline: none;
+  color: var(--ink); background: #fffefa; font: 17px 'Cormorant Garamond', Georgia, serif;
+}
+.wishes-form input:focus, .wishes-form textarea:focus {
+  border-color: #9b7133; box-shadow: 0 0 0 3px rgba(216,182,106,.18);
+}
+.wishes-form textarea { resize: vertical; min-height: 125px; }
+.wishes-submit {
+  width: 100%; margin-top: 2px; border: 1px solid var(--gold); cursor: pointer;
+  font: 600 12px Arial, sans-serif;
+}
+.wishes-note { margin: 14px 0 0; color: #8d7046; font: 12px/1.5 Arial, sans-serif; text-align: center; }
